@@ -96,4 +96,4 @@ fake-news-detection/
 
 **Rejoice Okorie**
 
-GitHub: [Add your GitHub profile link here]
+GitHub: https://github.com/Rejoice-Okorie/fake-news-detection.git
